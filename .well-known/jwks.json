@@ -1,0 +1,17 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "1QWuDCPGt0t8RtdH0x5X0tlLpfzDP0gyxmC9NSEVWiI",
+      "y": "Q5eqkhWxfP9TIfx0MJmeaa4cFIpGD4_aPPvV0ACve5U",
+      "kid": "2026-06-23_753",
+      "use": "sig",
+      "alg": "ES256",
+      "aauth": {
+        "device": "macbookair.lan",
+        "created": "2026-06-23"
+      }
+    }
+  ]
+}
